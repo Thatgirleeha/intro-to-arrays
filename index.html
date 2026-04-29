@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Arrays</title>
+    </head>
+    <body>
+        <p id="demo"></p>
+        <p id="demo2"></p>
+        <p id="demo3"></p>
+        <p id="demo4"></p>
+        <script>
+            //create an Arrays
+            var fruits=["mango","strawberry","raisins","grapes","blueberrys"];
+            //display the whole array in html
+            document.getElementById("demo").innerHTML="the following are fruits!"+fruits;
+            //display a specific element in the array
+            document.getElementById("demo2").innerHTML="3rd Index:"+fruits[3]
+            //join the array
+            document.getElementById("demo3").innerHTML=fruits.join("*");
+            //pop the array
+            document.getElementById("demo4").innerHTML=fruits.pop()
+
+        </script>
+    </body>
+</html>
